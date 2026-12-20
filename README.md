@@ -4,36 +4,38 @@ Sistema integral y soberano de gestión comercial para Windows y Android. Diseñ
 
 Desarrollado y distribuido por **FranGia Tech – Servicio Informático**.
 - **Teléfono / WhatsApp Oficial**: +54 9 260 403-1448
-- **Versión Actual**: v1.1.38 Oficial
+- **Versión Actual**: v1.1.39 Oficial
 - **Fecha de Lanzamiento**: 20 de diciembre de 2026
 
 ---
 
 ## 📦 Descargas Oficiales (Releases)
 
-**Novedad en Caja.** Si Mercado Pago cambia un pago de aprobado a en revisión antes de cerrar la venta, Caja espera la confirmación antes de registrar el ingreso y descontar stock.
+**Una cuenta para Windows y Android.** Podés [probar FranGia Gestión gratis durante 7 días](https://descargas.frangiatech.com.ar/comprar#cuenta) sin tarjeta. Guardá tu clave privada de cuenta para vincular una PC y un celular. Ambos comparten el vencimiento y cada uno conserva sus propios datos.
+
+Si compraste por la web, vinculá tu comprobante privado a la cuenta. Para renovar usá el equipo de la compra original y vinculá el nuevo comprobante a la misma cuenta. Si compraste en Microsoft Store, en la edición 1.1.39 o posterior usá «Restaurar mi compra» y copiá el pase de 10 minutos en «Mi cuenta».
 
 Para actualizar, instalá sobre la versión anterior sin desinstalar. Si usás la edición de Microsoft Store, actualizá desde la biblioteca de la tienda cuando esté disponible.
 
 | Plataforma | Archivo | Requisitos Mínimos | Verificación SHA-256 |
 | :--- | :--- | :--- | :--- |
-| **Windows Desktop** | `FranGia_Gestion_Setup_v1.1.38.exe` | Windows 10 / 11 (64-bit) | `10339CDB28B8AF1572DDC67ADAC3113121BC3744E64F28CDB49A05CCABAAD119` |
-| **Android Teléfono/Tablet** | `FranGia_Gestion_v1.1.38_Signed.apk` | Android 7.0 o superior | `10176921F98AEDB99CC0A87D93B21E3914BA2D7D54718553E365AD0F77E76948` |
+| **Windows Desktop** | `FranGia_Gestion_Setup_v1.1.39.exe` | Windows 10 / 11 (64-bit) | `175212481767D09732643F21989ADA15E1AF0F0C41FAAE08C1D0768F8E780180` |
+| **Android Teléfono/Tablet** | `FranGia_Gestion_v1.1.39_Signed.apk` | Android 7.0 o superior | `50E595C6217F8B5236325D29E19FE08EC89C6647CD9E89828B504B87A4E2E945` |
 
 ---
 
 ## 🚀 Guía Rápida de Instalación
 
 ### 🖥️ Windows
-1. Descargue el instalador `FranGia_Gestion_Setup_v1.1.38.exe`.
+1. Descargue el instalador `FranGia_Gestion_Setup_v1.1.39.exe`.
 2. Ejecute el archivo e instálelo en su equipo. Se creará automáticamente un acceso directo en el escritorio.
 3. Al abrir por primera vez, el sistema detectará el **Device ID** único de su equipo.
-4. Comuníquese al WhatsApp de **FranGia Tech (2604031448)** para recibir su código de activación.
+4. Entrá a «Mi cuenta» e indicá el identificador de tu PC. Pegá el código de Windows en «Activar licencia».
 
 ### 📱 Android
-1. Descargue el archivo `FranGia_Gestion_v1.1.38_Signed.apk` en su dispositivo.
+1. Descargue el archivo `FranGia_Gestion_v1.1.39_Signed.apk` en su dispositivo.
 2. Si el sistema lo solicita, autorice la instalación de fuentes desconocidas para su explorador de archivos.
-3. Abra la aplicación, acepte los términos de uso y active el dispositivo ingresando el código provisto por FranGia Tech.
+3. En «Mi cuenta», vinculá el identificador del teléfono. Copiá el código de Android en «Activar licencia» de ese teléfono.
 
 ---
 
@@ -47,5 +49,5 @@ Para actualizar, instalá sobre la versión anterior sin desinstalar. Si usás l
 © 2026 FranGia Tech. Todos los derechos reservados.
 
 ## Enlaces de descarga
-- [FranGia_Gestion_Setup_v1.1.38.exe](https://github.com/matiasprof-SR/frangia-gestion-releases/releases/download/v1.1.38/FranGia_Gestion_Setup_v1.1.38.exe)
-- [FranGia_Gestion_v1.1.38_Signed.apk](https://github.com/matiasprof-SR/frangia-gestion-releases/releases/download/v1.1.38/FranGia_Gestion_v1.1.38_Signed.apk)
+- [FranGia_Gestion_Setup_v1.1.39.exe](https://github.com/matiasprof-SR/frangia-gestion-releases/releases/download/v1.1.39/FranGia_Gestion_Setup_v1.1.39.exe)
+- [FranGia_Gestion_v1.1.39_Signed.apk](https://github.com/matiasprof-SR/frangia-gestion-releases/releases/download/v1.1.39/FranGia_Gestion_v1.1.39_Signed.apk)
